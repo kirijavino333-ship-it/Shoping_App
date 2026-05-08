@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ShopEasy</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+      ShopEasy
+    </div>
+
+    <nav>
+
+      <a href="#" onclick="showSection('home')">
+        Home
+      </a>
+
+      <a href="#" onclick="showSection('products')">
+        Products
+      </a>
+
+      <a href="#" onclick="showSection('mens')">
+        Mens
+      </a>
+
+      <a href="#" onclick="showSection('women')">
+        Womens
+      </a>
+
+      <a href="#" onclick="showSection('contact')">
+        Contact
+      </a>
+
+    </nav>
+
+    <!-- CART BUTTON -->
+
+    <div class="cart-btn"
+    onclick="showSection('cart')">
+
+      <i class="fa-solid fa-cart-shopping"></i>
+
+      <span id="cart-count">0</span>
+
+    </div>
+
+  </header>
+
+  <!-- HOME SECTION -->
+
+  <section id="home-section">
+
+    <!-- HERO -->
+
+    <div class="hero">
+
+      <div class="hero-content">
+
+        <h1>
+          Welcome To ShopEasy
+        </h1>
+
+        <p>
+          Best Online Shopping Website
+        </p>
+
+        <button onclick="showSection('products')">
+          Shop Now
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- OFFERS -->
+
+    <div class="offers">
+
+      <div class="offer-card">
+        🔥 Buy 1 Get 1 Free
+      </div>
+
+      <div class="offer-card">
+        🎉 50% OFF On Shoes
+      </div>
+
+      <div class="offer-card">
+        ⚡ Free Delivery Today
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+
+  <section id="products-section" class="hidden">
+
+    <div class="products">
+
+      <h2>All Products</h2>
+
+      <div class="product-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop"
+          alt="Shoes">
+
+          <div class="card-content">
+
+            <h3>Running Shoes</h3>
+
+            <p class="price">
+              ₹1999
+            </p>
+
+            <button
+            onclick="addToCart('Running Shoes',1999)">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 2 -->
+
+        <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1000&auto=format&fit=crop"
+          alt="Watch">
+
+          <div class="card-content">
+
+            <h3>Smart Watch</h3>
+
+            <p class="price">
+              ₹2999
+            </p>
+
+            <button
+            onclick="addToCart('Smart Watch',2999)">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 3 -->
+
+        <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000&auto=format&fit=crop"
+          alt="Headphones">
+
+          <div class="card-content">
+
+            <h3>Headphones</h3>
+
+            <p class="price">
+              ₹999
+            </p>
+
+            <button
+            onclick="addToCart('Headphones',999)">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT 4 -->
+
+        <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000&auto=format&fit=crop"
+          alt="Mobile">
+
+          <div class="card-content">
+
+            <h3>Mobile Phone</h3>
+
+            <p class="price">
+              ₹14999
+            </p>
+
+            <button
+            onclick="addToCart('Mobile Phone',14999)">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- MENS SECTION -->
+
+  <section id="mens-section" class="hidden">
+
+    <div class="products">
+
+      <h2>Mens Collection</h2>
+
+      <div class="product-grid">
+
+        <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop">
+
+          <div class="card-content">
+
+            <h3>Mens Jacket</h3>
+
+            <p class="price">
+              ₹2499
+            </p>
+
+            <button
+            onclick="addToCart('Mens Jacket',2499)">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1000&auto=format&fit=crop">
+
+          <div class="card-content">
+
+            <h3>Mens T-Shirt</h3>
+
+            <p class="price">
+              ₹799
+            </p>
+
+            <button
+            onclick="addToCart('Mens T-Shirt',799)">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- WOMENS SECTION -->
+
+  <section id="women-section" class="hidden">
+
+    <div class="products">
+
+      <h2>Womens Collection</h2>
+
+      <div class="product-grid">
+
+        <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1000&auto=format&fit=crop">
+
+          <div class="card-content">
+
+            <h3>Women Dress</h3>
+
+            <p class="price">
+              ₹1899
+            </p>
+
+            <button
+            onclick="addToCart('Women Dress',1899)">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1000&auto=format&fit=crop">
+
+          <div class="card-content">
+
+            <h3>Hand Bag</h3>
+
+            <p class="price">
+              ₹1499
+            </p>
+
+            <button
+            onclick="addToCart('Hand Bag',1499)">
+              Add To Cart
+            </button>
+
+          </div>
+
+          <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1000&auto=format&fit=crop">
+
+          <div class="card-content">
+
+            <h3>Hand Bag</h3>
+
+            <p class="price">
+              ₹1499
+            </p>
+
+            <button
+            onclick="addToCart('Hand Bag',1499)">
+              Add To Cart
+            </button>
+
+          </div>
+
+
+          <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1000&auto=format&fit=crop">
+
+          <div class="card-content">
+
+            <h3>Hand Bag</h3>
+
+            <p class="price">
+              ₹1499
+            </p>
+
+            <button
+            onclick="addToCart('Hand Bag',1499)">
+              Add To Cart
+            </button>
+
+          </div>
+
+
+          <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1000&auto=format&fit=crop">
+
+          <div class="card-content">
+
+            <h3>Hand Bag</h3>
+
+            <p class="price">
+              ₹1499
+            </p>
+
+            <button
+            onclick="addToCart('Hand Bag',1499)">
+              Add To Cart
+            </button>
+
+          </div>
+          <div class="card">
+
+          <img
+          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1000&auto=format&fit=crop">
+
+          <div class="card-content">
+
+            <h3>Hand Bag</h3>
+
+            <p class="price">
+              ₹1499
+            </p>
+
+            <button
+            onclick="addToCart('Hand Bag',1499)">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CART SECTION -->
+
+  <section id="cart-section" class="hidden">
+
+    <div class="cart-page">
+
+      <h2>
+        Your Cart
+      </h2>
+
+      <div id="cart-items"></div>
+
+      <div class="cart-total">
+
+        <h3 id="total-price">
+          Total : ₹0
+        </h3>
+
+        <button class="checkout-btn">
+          Proceed To Checkout
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT SECTION -->
+
+  <section id="contact-section" class="hidden">
+
+    <div class="contact">
+
+      <div class="contact-card">
+
+        <h2>
+          Contact Us
+        </h2>
+
+        <form class="contact-form">
+
+          <input
+          type="text"
+          placeholder="Enter Your Name">
+
+          <input
+          type="email"
+          placeholder="Enter Your Email">
+
+          <textarea
+          placeholder="Enter Your Message"></textarea>
+
+          <button>
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 ShopEasy | All Rights Reserved
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
